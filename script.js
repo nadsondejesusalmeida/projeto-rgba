@@ -1,4 +1,5 @@
 import {
+	showToast,
 	toRgbaString,
 	rangeColorSettings,
 	rgbaSettings,
@@ -52,6 +53,7 @@ rgbaCopyButton.addEventListener('click', (event) => {
 	}, 1500);
 	
 	navigator.clipboard.writeText(rgbaDisplayText.textContent);
+	showToast('Copiado para a área de transferência!');
 });
 
 loadRgbaFromLocalStorage(rgbaControls, rgbaDisplayText);
