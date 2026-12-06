@@ -35,6 +35,7 @@
 	<link rel="canonical" href="https://nadsondejesusalmeida.github.io/projeto-rgba/" />
 	<link rel="stylesheet" href="https://nadsondejesusalmeida.github.io/assets/styles/root.css" type="text/css" media="all" />
 	<link rel="stylesheet" href="https://nadsondejesusalmeida.github.io/assets/styles/keyframes.css" type="text/css" media="all" />
+	<link rel="stylesheet" href="https://nadsondejesusalmeida.github.io/assets/styles/components/global-sidebar.css" type="text/css" media="all" />
 	<link rel="stylesheet" href="https://nadsondejesusalmeida.github.io/style.css" type="text/css" media="all" />
 	<link rel="stylesheet" href="style.css" type="text/css" media="all" />
 	<script type="application/ld+json">
@@ -51,8 +52,8 @@
 </head>
 <body>
 	<header>
+		<button type="button" id="global-sidebar-open-button"></button>
 		<h1>RGBA</h1>
-		<button type="button" id="theme-color-button"></button>
 	</header> 
 	
 	<main>
@@ -92,7 +93,10 @@
 		</div> <!-- Fim #rgba-container -->
 	</main>
 	
+	<button type="button" id="theme-color-button" class="default"></button>
+	
 	<script src="https://nadsondejesusalmeida.github.io/assets/scripts/theme.js"></script>
+	<script src="https://nadsondejesusalmeida.github.io/assets/scripts/ui/global-sidebar.js" type="text/javascript" charset="utf-8"></script>
 	<script src="script.js" type="module" charset="utf-8"></script>
 </body>
 </html>
